@@ -1,3 +1,4 @@
+
 /* Create a program to store and display user profiles for a basic application. Your program should store and display one profile that contains the following:
 ● User name
 ● Age
@@ -17,3 +18,9 @@ the following:
 ● The second hobby from the hobbies array*/
 console.log("User Name:", profile[0]);
 console.log("Second Hobby:", profile[4][1]);
+
+/* Task 3: Modify the Profile. Make the following updates:
+● Update the user’s age to a new value.
+● Add a new hobby to the hobbies array.*/
+profile[1] = 26;                  
+profile[4].push("Photography");

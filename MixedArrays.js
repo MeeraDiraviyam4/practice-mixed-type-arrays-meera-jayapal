@@ -10,7 +10,7 @@
 required elements. Fill the array with data for one fictional user profile. Remember
 to include all the elements (user name, age, subscription status, user’s location,
 user’s hobbies).*/
-let profile = ["Alexander", 25, "Premium", { city: "St Louis" }, ["Basket Ball", "Cycling"]];
+let profile = ["Alexander", 25, "Premium", { city: "St Louis", state: "Missouri"}, ["Basket Ball", "Cycling"]];
 
 /* Task 2: Access and Log Profile Details. Use console.log() to access and display
 the following:
@@ -24,3 +24,7 @@ console.log("Second Hobby:", profile[4][1]);
 ● Add a new hobby to the hobbies array.*/
 profile[1] = 26;                  
 profile[4].push("Photography");
+
+//Task 4: Display the Updated Profile. Log the entire updated profile to verify the changes.
+
+console.log("Updated Profile:", profile);

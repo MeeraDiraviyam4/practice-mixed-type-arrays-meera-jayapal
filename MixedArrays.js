@@ -9,6 +9,11 @@
 required elements. Fill the array with data for one fictional user profile. Remember
 to include all the elements (user name, age, subscription status, user’s location,
 user’s hobbies).*/
-let profile = ["Alexander", 25, Premium, { city: "St Louis" }, ["Basket Ball", "Cycling"]];
+let profile = ["Alexander", 25, "Premium", { city: "St Louis" }, ["Basket Ball", "Cycling"]];
 
-
+/* Task 2: Access and Log Profile Details. Use console.log() to access and display
+the following:
+● The user’s name.
+● The second hobby from the hobbies array*/
+console.log("User Name:", profile[0]);
+console.log("Second Hobby:", profile[4][1]);
